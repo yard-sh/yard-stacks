@@ -942,7 +942,7 @@ async function renderAccount() {
     .catch(() => null);
 
   accountEl.textContent = "";
-  if (!me || !me.authenticated) return;
+  if (!me || !me.signed_in) return;
 
   if (me.email) {
     const avatar = el("span", "account__avatar", me.email.charAt(0).toUpperCase());

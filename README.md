@@ -111,8 +111,8 @@ starts from an empty database.
 
 The service logs one line per action. Read them back with:
 
-    yard service logs --since 2h
-    yard service logs --since 2h | grep 'cards.reorder'
+    yard service logs --window 2h
+    yard service logs --window 2h | grep 'cards.reorder'
 
 Every line starts with `[stacks]` and is a single event, so it greps cleanly:
 
@@ -143,7 +143,7 @@ advances the clock at I/O boundaries.
     yard releases publish <tag>               publish the draft, which makes it live
     yard service open                         print/open the live app URL
     yard db query "select * from cards"
-    yard service logs --since 2h
+    yard service logs --window 2h
 
 Nothing serves a draft release, so pushing is safe to repeat as often as you
 like; the app only changes for users at `yard releases publish`.
