@@ -61,7 +61,7 @@ in `landing-page/fonts/` under the SIL Open Font License 1.1.
 ## How it fits together
 
 The service's `access` is `"authenticated"`, so Yard Auth signs visitors in
-and hands the service a trusted `X-Yard-User-Id` header. The first sign-in
+and hands the service a trusted `Yard-User-Id` header. The first sign-in
 shows a consent screen that names Stacks and what it receives; after that,
 sign-in is silent until the person disconnects Stacks on the security page of
 their Yard account. Every row is scoped to that user id, and every write
